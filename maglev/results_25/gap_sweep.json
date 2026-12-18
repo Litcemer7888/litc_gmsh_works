@@ -1,0 +1,218 @@
+{
+  "base_air_gap_m": 0.01,
+  "target_lift_kg_per_m": 645.0,
+  "target_force_N_per_m": 6325.28925,
+  "gap_sweep_mesh_scale": 2.0,
+  "rows": [
+    {
+      "gap_multiplier": 0.5,
+      "air_gap_mm": 5.0,
+      "holding_current_A": 14.828125,
+      "achieved_force_N_per_m": 6304.406915828554,
+      "achieved_lift_kg_per_m": 642.8705945280553,
+      "converged": true,
+      "n_solves": 8,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.55,
+      "air_gap_mm": 5.500000000000001,
+      "holding_current_A": 16.21826171875,
+      "achieved_force_N_per_m": 6314.675840508626,
+      "achieved_lift_kg_per_m": 643.9177334266673,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.6,
+      "air_gap_mm": 6.0,
+      "holding_current_A": 17.738723754882812,
+      "achieved_force_N_per_m": 6416.497497625594,
+      "achieved_lift_kg_per_m": 654.3006528861125,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.65,
+      "air_gap_mm": 6.500000000000001,
+      "holding_current_A": 18.84739398956299,
+      "achieved_force_N_per_m": 6285.686158576388,
+      "achieved_lift_kg_per_m": 640.9616085591297,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.7,
+      "air_gap_mm": 6.999999999999999,
+      "holding_current_A": 20.025356113910675,
+      "achieved_force_N_per_m": 6214.018247808817,
+      "achieved_lift_kg_per_m": 633.6535155031348,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.75,
+      "air_gap_mm": 7.5,
+      "holding_current_A": 21.589837060309947,
+      "achieved_force_N_per_m": 6338.637068411643,
+      "achieved_lift_kg_per_m": 646.3610986842237,
+      "converged": true,
+      "n_solves": 8,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.8,
+      "air_gap_mm": 8.0,
+      "holding_current_A": 22.939201876579318,
+      "achieved_force_N_per_m": 6354.182989981403,
+      "achieved_lift_kg_per_m": 647.9463415112606,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.85,
+      "air_gap_mm": 8.5,
+      "holding_current_A": 24.372901993865526,
+      "achieved_force_N_per_m": 6406.424622789039,
+      "achieved_lift_kg_per_m": 653.2735055078991,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.9,
+      "air_gap_mm": 9.000000000000002,
+      "holding_current_A": 25.134555181173823,
+      "achieved_force_N_per_m": 6205.5403441372355,
+      "achieved_lift_kg_per_m": 632.7890099205372,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 0.95,
+      "air_gap_mm": 9.5,
+      "holding_current_A": 26.705464879997187,
+      "achieved_force_N_per_m": 6313.963818402949,
+      "achieved_lift_kg_per_m": 643.8451273781515,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.0,
+      "air_gap_mm": 10.0,
+      "holding_current_A": 28.37455643499701,
+      "achieved_force_N_per_m": 6444.540920958809,
+      "achieved_lift_kg_per_m": 657.1602862301407,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.05,
+      "air_gap_mm": 10.5,
+      "holding_current_A": 29.261261323590666,
+      "achieved_force_N_per_m": 6311.438811884408,
+      "achieved_lift_kg_per_m": 643.5876483696684,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.1,
+      "air_gap_mm": 11.000000000000002,
+      "holding_current_A": 30.175675739952872,
+      "achieved_force_N_per_m": 6211.163070231829,
+      "achieved_lift_kg_per_m": 633.3623684165162,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.15,
+      "air_gap_mm": 11.5,
+      "holding_current_A": 32.06165547369993,
+      "achieved_force_N_per_m": 6393.554567385369,
+      "achieved_lift_kg_per_m": 651.9611250921946,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.2,
+      "air_gap_mm": 12.0,
+      "holding_current_A": 33.06358220725305,
+      "achieved_force_N_per_m": 6326.480747570371,
+      "achieved_lift_kg_per_m": 645.1214989390231,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.25,
+      "air_gap_mm": 12.5,
+      "holding_current_A": 34.09681915122971,
+      "achieved_force_N_per_m": 6270.337870369109,
+      "achieved_lift_kg_per_m": 639.3965187264876,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.3,
+      "air_gap_mm": 13.000000000000002,
+      "holding_current_A": 35.16234474970564,
+      "achieved_force_N_per_m": 6231.268309455506,
+      "achieved_lift_kg_per_m": 635.4125322567346,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.35,
+      "air_gap_mm": 13.500000000000002,
+      "holding_current_A": 36.26116802313394,
+      "achieved_force_N_per_m": 6204.5715599432115,
+      "achieved_lift_kg_per_m": 632.6902214255849,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.4,
+      "air_gap_mm": 13.999999999999998,
+      "holding_current_A": 38.52749102457982,
+      "achieved_force_N_per_m": 6434.866871052159,
+      "achieved_lift_kg_per_m": 656.1738076766438,
+      "converged": true,
+      "n_solves": 6,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.45,
+      "air_gap_mm": 14.499999999999998,
+      "holding_current_A": 39.73147511909794,
+      "achieved_force_N_per_m": 6424.696329254595,
+      "achieved_lift_kg_per_m": 655.1367010400693,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    },
+    {
+      "gap_multiplier": 1.5,
+      "air_gap_mm": 15.0,
+      "holding_current_A": 40.97308371656975,
+      "achieved_force_N_per_m": 6427.894147016086,
+      "achieved_lift_kg_per_m": 655.4627877018235,
+      "converged": true,
+      "n_solves": 7,
+      "error": ""
+    }
+  ]
+}

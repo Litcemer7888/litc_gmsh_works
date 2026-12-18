@@ -1,0 +1,163 @@
+{
+  "parameters": {
+    "rail_width": 1.032,
+    "rail_height": 0.09,
+    "stator_slot_height": 0.043,
+    "stator_tooth_width": 0.043,
+    "stator_slot_width": 0.043,
+    "air_gap": 0.01,
+    "pole_width": 0.17,
+    "pole_spacing": 0.2665,
+    "core_yoke_height": 0.045,
+    "core_leg_length": 0.08,
+    "coil_width": 0.0965,
+    "coil_height": 0.065,
+    "coil_y_offset": 0.008,
+    "turns": 270,
+    "current": 25.0,
+    "mu_r_core": 1000.0,
+    "mu_r_rail": 1000.0,
+    "nonlinear": true,
+    "mu_r_initial": 5000.0,
+    "b_sat": 1.8,
+    "h_sat": 10000.0,
+    "bh_exponent": 13,
+    "newton_seed_mu_r": 1000.0,
+    "newton_max_iter": 40,
+    "newton_rtol": 1e-09,
+    "newton_atol": 1e-14,
+    "newton_max_backtracks": 8,
+    "stack_depth": 0.185,
+    "model_length_along_track": 0.533,
+    "gap_slab_top_frac": 0.2,
+    "gap_slab_bot_frac": 0.8,
+    "run_virtual_work_check": true,
+    "virtual_work_delta": 0.0005,
+    "mesh_scale": 0.7,
+    "mesh_size_min": 0.0015,
+    "mesh_size_max": 0.1,
+    "mesh_refine_dist_min": 0.003,
+    "mesh_refine_dist_max": 0.05,
+    "mesh_boundary_sampling": 300,
+    "air_box_x": 1.5,
+    "air_box_y_min": -0.7,
+    "air_box_y_max": 0.5,
+    "airbox_factors": [
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "airbox_tol": 0.01,
+    "airbox_keep_meshes": false
+  },
+  "saturation": {
+    "nonlinear": true,
+    "newton_converged": true,
+    "newton_iterations": 15,
+    "newton_history": [
+      {
+        "iter": 1,
+        "residual": 1032691.2462984787,
+        "step": 1.0
+      },
+      {
+        "iter": 2,
+        "residual": 364806.122908062,
+        "step": 1.0
+      },
+      {
+        "iter": 3,
+        "residual": 128870.11637475317,
+        "step": 1.0
+      },
+      {
+        "iter": 4,
+        "residual": 45523.69024164896,
+        "step": 1.0
+      },
+      {
+        "iter": 5,
+        "residual": 16080.610241507984,
+        "step": 1.0
+      },
+      {
+        "iter": 6,
+        "residual": 5679.03518975861,
+        "step": 1.0
+      },
+      {
+        "iter": 7,
+        "residual": 2003.9552994129335,
+        "step": 1.0
+      },
+      {
+        "iter": 8,
+        "residual": 705.1139890735155,
+        "step": 1.0
+      },
+      {
+        "iter": 9,
+        "residual": 245.75631261531882,
+        "step": 1.0
+      },
+      {
+        "iter": 10,
+        "residual": 83.29204050318403,
+        "step": 1.0
+      },
+      {
+        "iter": 11,
+        "residual": 26.008987682968,
+        "step": 1.0
+      },
+      {
+        "iter": 12,
+        "residual": 6.320197279494256,
+        "step": 1.0
+      },
+      {
+        "iter": 13,
+        "residual": 0.7617364119179753,
+        "step": 1.0
+      },
+      {
+        "iter": 14,
+        "residual": 0.016828905469917436,
+        "step": 1.0
+      },
+      {
+        "iter": 15,
+        "residual": 1.0226134152107215e-05,
+        "step": 1.0
+      }
+    ],
+    "peak_b_iron_T": 1.808596529280423,
+    "min_mu_r_iron": 135.49532712987386
+  },
+  "energies": {
+    "energy_J_per_m_depth": 227.50977075322402,
+    "coenergy_J_per_m_depth": 232.2744236280423
+  },
+  "forces_maxwell": {
+    "fy_N_per_m_depth": 15233.265060116151,
+    "fx_N_per_m_depth": -7.372975826198325,
+    "fy_N": 2818.154036121488,
+    "fx_N": -1.3640005278466902,
+    "fy_N_per_m_track": 5287.343407357388,
+    "fx_N_per_m_track": -2.5591004274797187,
+    "lift_kg_per_m_track": 539.1589796064292
+  },
+  "forces_virtual_work": {
+    "delta_m": 0.0005,
+    "coenergy_minus": 240.28056605154762,
+    "coenergy_nominal": 232.2744236280424,
+    "coenergy_plus": 224.9790168427839,
+    "fy_N_per_m_depth": 15301.54920876373,
+    "fy_N": 2830.78660362129,
+    "fy_N_per_m_track": 5311.044284467711,
+    "lift_kg_per_m_track": 541.5757964715485,
+    "maxwell_fy_N_per_m_depth": 15233.265060116139,
+    "relative_difference": 0.004482568141374623
+  }
+}

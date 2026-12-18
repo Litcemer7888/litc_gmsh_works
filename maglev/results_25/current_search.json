@@ -1,0 +1,55 @@
+{
+  "target_lift_kg_per_m": 645.0,
+  "target_force_N_per_m_track": 6325.28925,
+  "found_current_A": 25.4296875,
+  "achieved_force_N_per_m_track": 6338.832855438001,
+  "achieved_lift_kg_per_m": 646.3810634047306,
+  "converged": true,
+  "history": [
+    {
+      "current_A": 1.0,
+      "fy_N_per_m_track": 10.443086385473517,
+      "note": "lower bracket"
+    },
+    {
+      "current_A": 60.0,
+      "fy_N_per_m_track": 13061.45969551065,
+      "note": "upper bracket"
+    },
+    {
+      "current_A": 30.5,
+      "fy_N_per_m_track": 7937.275905953394,
+      "note": "bisect 1"
+    },
+    {
+      "current_A": 15.75,
+      "fy_N_per_m_track": 2588.068356072799,
+      "note": "bisect 2"
+    },
+    {
+      "current_A": 23.125,
+      "fy_N_per_m_track": 5435.59245541088,
+      "note": "bisect 3"
+    },
+    {
+      "current_A": 26.8125,
+      "fy_N_per_m_track": 6829.597993410549,
+      "note": "bisect 4"
+    },
+    {
+      "current_A": 24.96875,
+      "fy_N_per_m_track": 6165.846438840633,
+      "note": "bisect 5"
+    },
+    {
+      "current_A": 25.890625,
+      "fy_N_per_m_track": 6507.222753928328,
+      "note": "bisect 6"
+    },
+    {
+      "current_A": 25.4296875,
+      "fy_N_per_m_track": 6338.832855438001,
+      "note": "bisect 7"
+    }
+  ]
+}
